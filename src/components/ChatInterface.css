@@ -1,0 +1,84 @@
+.chat-interface {
+  display: flex;
+  height: 100vh;
+  background-color: #000000;
+}
+
+.chat-content {
+  flex: 1;
+  margin-left: 60px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 180px; /* Space for chat input container */
+}
+
+.welcome-message {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #888;
+}
+
+.welcome-message h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.welcome-message p {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.messages-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.message-group {
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.ai-responses {
+  display: flex;
+  align-items: start;
+  overflow-x: auto;
+  padding: 0 1rem 1rem 0;
+  scroll-behavior: smooth;
+  /* Ensure exactly 4 boxes are visible in viewport */
+  width: calc(100vw - 60px);
+}
+
+/* Custom scrollbar styling */
+.ai-responses::-webkit-scrollbar {
+  height: 8px;
+}
+
+.ai-responses::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-radius: 4px;
+}
+
+.ai-responses::-webkit-scrollbar-thumb {
+  background: #444444;
+  border-radius: 4px;
+}
+
+.ai-responses::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
+
+@media (max-width: 768px) {
+  .chat-content {
+    margin-left: 50px;
+    padding: 1rem 1rem 220px 1rem; /* Increased bottom padding for mobile */
+  }
+  
+  .ai-responses {
+    gap: 0.75rem;
+  }
+}
